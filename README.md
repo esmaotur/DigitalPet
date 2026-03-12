@@ -1,50 +1,69 @@
-# Welcome to your Expo app 👋
+# 🐾 Dijital Evcil Hayvan (Tamagotchi) – React Native
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Bu proje **React Native ve Expo** kullanılarak geliştirilmiş basit bir **Dijital Evcil Hayvan (Tamagotchi)** uygulamasıdır.
+Proje, React Native'in temel kavramlarını öğrenmek ve uygulamak amacıyla geliştirilmiştir.
 
-## Get started
+## 🎯 Projenin Amacı
 
-1. Install dependencies
+Bu projede aşağıdaki React Native kavramlarının pratiği yapılmıştır:
 
-   ```bash
-   npm install
-   ```
+* JSX yapısı
+* Fonksiyonel component kullanımı
+* Props kullanımı
+* useState ile state yönetimi
+* Butonlar ile kullanıcı etkileşimi
+* StyleSheet ile temel arayüz tasarımı
 
-2. Start the app
+## 📱 Uygulama Özellikleri
 
-   ```bash
-   npx expo start
-   ```
+* Evcil hayvanın **isim ve tür bilgisi** görüntülenir
+* Evcil hayvanın **açlık seviyesi** takip edilir
+* Evcil hayvanın **mutluluk seviyesi** takip edilir
+* **Besle** butonu ile açlık seviyesi azaltılır
+* **Oyna** butonu ile mutluluk seviyesi artırılır
+* Mutluluk seviyesine göre evcil hayvanın **ruh hali emojilerle değişir**
 
-In the output, you'll find options to open the app in a
+Örnek ruh halleri:
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+* 😸 Mutlu
+* 🙂 Normal
+* 😿 Üzgün
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## 🛠 Kullanılan Teknolojiler
 
-## Get a fresh project
+* React Native
+* Expo
+* TypeScript
+* StyleSheet
 
-When you're ready, run:
+## 🚀 Projeyi Çalıştırma
+
+Projeyi çalıştırmak için aşağıdaki adımları izleyebilirsiniz:
 
 ```bash
-npm run reset-project
+npm install
+npx expo start
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+Ardından uygulamayı:
 
-## Learn more
+* Expo Go uygulaması ile telefonunuzda
+* Android Emulator
+* Web tarayıcısı
 
-To learn more about developing your project with Expo, look at the following resources:
+üzerinden çalıştırabilirsiniz.
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+## 🤖 Yapay Zeka Kullanımı
 
-## Join the community
+Bu proje geliştirilirken yapay zeka araçlarından destek alınmıştır. Yapay zeka kullanımı özellikle:
 
-Join our community of developers creating universal apps.
+* Arayüz iyileştirmeleri
+* Kod düzenleme (refactoring)
+* Clean code önerileri
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+konularında yardımcı olmuştur.
+
+## 👩‍💻 Geliştirici
+
+**Esma Otur**
+
